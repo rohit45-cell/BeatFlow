@@ -1,0 +1,64 @@
+.app {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Ambient background */
+.app__bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.app__orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.07;
+  animation: orb-float 12s ease-in-out infinite alternate;
+}
+
+.app__orb--1 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, #1DB954, transparent 70%);
+  top: -200px; right: -100px;
+  animation-duration: 14s;
+}
+.app__orb--2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, #8B5CF6, transparent 70%);
+  bottom: 200px; left: -100px;
+  animation-duration: 10s;
+  animation-delay: -4s;
+}
+.app__orb--3 {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, #0EA5E9, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  animation-duration: 16s;
+  animation-delay: -7s;
+}
+
+[data-theme="light"] .app__orb { opacity: 0.12; }
+
+@keyframes orb-float {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(30px, -40px) scale(1.1); }
+}
+.app__orb--3 {
+  animation-name: orb-float-center;
+}
+@keyframes orb-float-center {
+  from { transform: translate(-50%, -50%) scale(1); }
+  to { transform: translate(calc(-50% + 20px), calc(-50% - 30px)) scale(1.08); }
+}
+
+/* Content wrapper */
+.app__content {
+  position: relative;
+  z-index: 1;
+}

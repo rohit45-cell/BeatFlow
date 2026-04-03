@@ -1,0 +1,60 @@
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.controls__btn {
+  position: relative;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  color: var(--text-secondary);
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+.controls__btn:hover { color: var(--text-primary); transform: scale(1.08); }
+.controls__btn.active { color: var(--accent); }
+
+.controls__btn--sm { width: 36px; height: 36px; font-size: 13px; }
+.controls__btn--md { width: 40px; height: 40px; background: var(--bg-card); border: 1px solid var(--border); }
+.controls__btn--md:hover { background: var(--bg-card-hover); border-color: var(--border-accent); }
+
+.controls__btn--play {
+  width: 54px; height: 54px;
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 4px 20px var(--accent-glow);
+  border: none;
+}
+.controls__btn--play:hover {
+  background: var(--accent-dim);
+  transform: scale(1.06);
+  box-shadow: 0 6px 28px var(--accent-glow);
+  color: white;
+}
+.controls__btn--play:active { transform: scale(0.97); }
+.controls__btn--play.loading { animation: pulse-green 1.2s ease-in-out infinite; }
+
+.controls__btn-dot {
+  position: absolute;
+  bottom: 3px;
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.controls__btn--sm .controls__btn-dot { bottom: 1px; }
+
+.controls__spinner {
+  width: 20px; height: 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse-green {
+  0%, 100% { box-shadow: 0 4px 20px var(--accent-glow); }
+  50% { box-shadow: 0 4px 32px rgba(29,185,84,0.5); }
+}

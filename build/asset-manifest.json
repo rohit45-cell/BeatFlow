@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/static/css/main.004e0d02.css",
+    "main.js": "/static/js/main.c4c1938a.js",
+    "static/media/song7.mpeg": "/static/media/song7.1bd4fcc1e2dc3bd108bd.mpeg",
+    "static/media/song10.mpeg": "/static/media/song10.feaa863c6b1b57545ce3.mpeg",
+    "static/media/song6.mpeg": "/static/media/song6.eb7e867de960b89350fa.mpeg",
+    "static/media/song8.mpeg": "/static/media/song8.afcd397023f3cd1c2cbc.mpeg",
+    "static/media/song5.mpeg": "/static/media/song5.8e48d8d5992346cbf207.mpeg",
+    "static/media/song4.mpeg": "/static/media/song4.86183fa62be248ad7c48.mpeg",
+    "static/media/song3.mpeg": "/static/media/song3.8418364a3bca45db5fb9.mpeg",
+    "static/media/song2.mpeg": "/static/media/song2.51d3b1bf2c2c2b2ea4fa.mpeg",
+    "static/media/song9.mpeg": "/static/media/song9.2cc42cea86d510595ef1.mpeg",
+    "static/media/song1.mpeg": "/static/media/song1.a866a9034b88e1e4e7c0.mpeg",
+    "index.html": "/index.html",
+    "main.004e0d02.css.map": "/static/css/main.004e0d02.css.map",
+    "main.c4c1938a.js.map": "/static/js/main.c4c1938a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.004e0d02.css",
+    "static/js/main.c4c1938a.js"
+  ]
+}
